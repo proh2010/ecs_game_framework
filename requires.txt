@@ -1,0 +1,4 @@
+pygame==2.6.1
+py-ecs-framework==0.0.4
+rich==15.0.0
+typer==0.27.2
